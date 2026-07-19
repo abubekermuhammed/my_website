@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>የእኔ የመጀመሪያ ድረ-ገጽ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>እንኳን ወደ ድረ-ገጼ በሰላም መጡ!</h1>
+    <p>ይህ በ Termux እና በ Python አማካኝነት በ Port 9001 ላይ እየሰራ ያለ ድረ-ገጽ ነው።</p>
+
+    <a href="https://www.google.com" target="_blank">ወደ ጎግል ለመሄድ እዚህ ይጫኑ</a>
+
+    <br><br>
+    <!-- የገለበጡት ፎቶ እዚህ ጋር ይወጣል (የፎቶው ስም my_image.jpg መሆኑን ያረጋግጡ) -->
+    <img src="my_image.jpg" alt="የእኔ ፎቶ">
+
+    <br><br>
+    <!-- የተወዳጅ ነገሮች ዝርዝር -->
+    <div class="list-container">
+        <h3>የእኔ ተወዳጅ ነገሮች፡</h3>
+        <ul>
+            <li>የኮምፒውተር ፕሮግራሚንግ መማር</li>
+            <li>የድር-ገጽ ግንባታ ጥናት</li>
+            <li>የተለያዩ ዜማዎችን ማዳመጥ</li>
+        </ul>
+    </div>
+
+    <br><br>
+    <!-- የጃቫስክሪፕት በተን (Button) -->
+    <button class="my-btn" onclick="sayHello()">እዚህ ይጫኑ!</button>
+
+    <script>
+        function sayHello() {
+            // ተጠቃሚውን ስሙን እንዲያስገባ ይጠይቃል
+            let name = prompt("እባክዎ ስምዎን ያስገቡ፡");
+
+            // ተጠቃሚው ስሙን ካስገባ በስሙ ሰላምታ ይሰጣል
+            if (name) {
+                alert("ሰላም " + name + " እንኳን ደህና መጣህ!");
+            }
+        }
+    </script>
+
+</body>
+</html>
+

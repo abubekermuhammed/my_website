@@ -1,0 +1,87 @@
+/* አጠቃላይ የገጹ አቀማመጥ */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+/* ዋናው ርዕስ */
+h1 {
+    color: #1a1a1a;
+    font-size: 24px;
+    margin-top: 20px;
+}
+
+/* ንዑስ ጽሑፎች */
+p {
+    font-size: 16px;
+    color: #555555;
+    line-height: 1.6;
+}
+
+/* የሊንክ (Link) ዲዛይን */
+a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #0056b3;
+}
+
+/* የፎቶው ስታይል */
+img {
+    width: 250px;          /* የፎቶው ስፋት */
+    height: 250px;         /* የፎቶው ቁመት (ከስፋቱ ጋር እኩል መሆን አለበት) */
+    border-radius: 50%;    /* ሙሉ በሙሉ ክብ ለማድረግ */
+    object-fit: cover;     /* ፎቶው ሳይለጠጥ/ሳይበላሽ በክቡ ውስጥ እንዲገባ */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* የተሻለ ጥላ ለመስጠት */
+    margin: 20px auto;     /* ፎቶው መሃል ላይ እንዲሆን */
+    display: block;
+}
+
+/* የተወዳጅ ነገሮች ሳጥን (Container) */
+.list-container {
+    background-color: #ffffff;
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    text-align: left;
+}
+
+/* የዝርዝር ነጥቦች */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+/* የበተን (Button) ዲዛይን */
+.my-btn {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.my-btn:hover {
+    background-color: #218838;
+    transform: scale(1.02);
+}
+
