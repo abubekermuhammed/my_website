@@ -1,0 +1,45 @@
+<!DOCTYPE htXml>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>የኔ መጀመሪያ ድረገፅ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ራስጌ (Header) -->
+    <header>
+<img src="me.jpg" alt="የኔ ፎቶ" class="profile-img">        <h1>እንኳን ወደ ድረገፃችን በደህና መጡ!</h1>        <p>በ Termux እና Python የበለፀገ ድንቅ ገፅ</p>
+    </header>
+    <!-- ዋናው ክፍል (Main Content) -->    <main>        <section class="about">            <h2>ስለ እኛ</h2>  <p>ይህ ገፅ በ HTML እና CSS ተደራጅቶ በሞባይል ስልክ የተገነባ የሙከራ ድረገፅ ነው።</p>
+
+            <!-- ሊንክ እና ምስል ማስገቢያ -->
+            <a href="https://www.google.com" target="_blank" class="btn">የበለጠ ለመረዳት</a>
+        </section>
+        <!-- ፎርም (Form) ማስገቢያ ክፍል -->
+        <section class="contact-form">
+            <h2>ይመዝገቡ</h2>
+            <form>
+                <div class="input-group">
+                    <label for="name">ስም፦</label>
+                    <input type="text" id="name" placeholder="ሙሉ ስምዎን ያስገቡ">
+                </div>
+                <div class="input-group">
+                    <label for="email">ኢሜይል፦</label>
+                    <input type="email" id="email" placeholder="ኢሜይልዎን ያስገቡ">
+                </div>
+                <button type="submit" class="submit-btn">አስገባ</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- ግርጌ (Footer) -->
+    <footer>
+        <p>© 2026 ሁሉንም መብቶች የተጠበቁ ናቸው።</p>
+    </footer>
+
+</body>
+</html>
+
+
