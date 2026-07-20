@@ -37,13 +37,14 @@ a:hover {
 /* የፎቶው ስታይል */
 img {
     width: 250px;          /* የፎቶው ስፋት */
-    height: 250px;         /* የፎቶው ቁመት (ከስፋቱ ጋር እኩል መሆን አለበት) */
-    border-radius: 50%;    /* ሙሉ በሙሉ ክብ ለማድረግ */
-    object-fit: cover;     /* ፎቶው ሳይለጠጥ/ሳይበላሽ በክቡ ውስጥ እንዲገባ */
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* የተሻለ ጥላ ለመስጠት */
+    height: 250px;         /* የፎቶው ቁመት */
+    border-radius: 50%;    /* ሙሉ በሙሉ ክብ */
+    object-fit: cover;     /* ፎቶው ሳይለጠጥ ቅርፁን እንዲጠብቅ */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); /* ፎቶው ላይ የሚያምር ጥላ ለመጨመር */
     margin: 20px auto;     /* ፎቶው መሃል ላይ እንዲሆን */
     display: block;
 }
+
 
 /* የተወዳጅ ነገሮች ሳጥን (Container) */
 .list-container {

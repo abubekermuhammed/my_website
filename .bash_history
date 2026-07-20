@@ -51,3 +51,11 @@ git commit -m "Initial beautiful design"
 git remote add origin https://github.com/abubekermuhammed/my_website.git
 git branch -M main
 git push -u origin main --force
+nano style.css
+git add style.css
+git rebase --continue
+git push -u origin main
+git rebase --abort
+git add .
+git commit -m "Fixing conflicts and updating website"
+git push -u origin main --force
