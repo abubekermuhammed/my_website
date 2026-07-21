@@ -1,4 +1,45 @@
-/* የማህበራዊ አዝራሮች ስታይል */
+body {
+    font-family: sans-serif;
+    background-color: #f8f9fa;
+    text-align: center;
+    padding: 20px;
+    color: #212529;
+}
+
+h1 {
+    color: #212529;
+    font-size: 24px;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    margin: 20px 0;
+}
+
+.list-container {
+    background-color: white;
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: right;
+}
+
+.list-container h3 {
+    margin-top: 0;
+    color: #000;
+}
+
+.list-container ul {
+    padding-right: 20px;
+    text-align: right;
+}
+
 .social-container {
     margin: 20px auto;
 }
@@ -19,3 +60,16 @@
     background-color: #0056b3;
 }
 
+.my-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.my-btn:hover {
+    background-color: #0056b3;
+}
