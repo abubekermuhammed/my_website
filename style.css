@@ -1,15 +1,42 @@
-body {
-    font-family: sans-serif;
-    background-color: #f8f9fa;
-    text-align: center;
-    padding: 20px;
-    color: #212529;
-    margin: 0;
+:root {
+    --bg-color: #f8f9fa;
+    --text-color: #212529;
+    --card-bg: #ffffff;
+    --primary-color: #007bff;
+    --border-color: #e9ecef;
 }
 
-h1 {
-    color: #212529;
-    font-size: 24px;
+[data-theme="dark"] {
+    --bg-color: #121212;
+    --text-color: #e0e0e0;
+    --card-bg: #1e1e1e;
+    --primary-color: #375a7f;
+    --border-color: #333333;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Dark Mode Toggle Button */
+.theme-toggle-btn {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
 }
 
 img {
@@ -22,32 +49,37 @@ img {
 }
 
 .list-container {
-    background-color: white;
+    background-color: var(--card-bg);
     max-width: 450px;
     margin: 20px auto;
     padding: 20px;
     border-radius: 10px;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
     text-align: right;
+    transition: background-color 0.3s;
 }
 
 .list-container h3 {
     margin-top: 0;
-    color: #007bff;
-    border-bottom: 2px solid #e9ecef;
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--border-color);
     padding-bottom: 8px;
 }
 
 .list-container ul {
     padding-right: 20px;
     text-align: right;
+    list-style-type: none;
 }
 
-/* የክህሎቶች (Skills) ዲዛይን */
+.list-container li {
+    margin-bottom: 15px;
+}
+
 .skills-badge {
     display: inline-block;
-    background-color: #e9ecef;
-    color: #495057;
+    background-color: var(--border-color);
+    color: var(--text-color);
     padding: 6px 12px;
     margin: 4px;
     border-radius: 20px;
@@ -55,7 +87,17 @@ img {
     font-weight: bold;
 }
 
-/* የእውቂያ ቅፅ (Form) ዲዛይን */
+.project-btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 5px 12px;
+    font-size: 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    margin-top: 5px;
+}
+
 .contact-form {
     display: flex;
     flex-direction: column;
@@ -66,10 +108,11 @@ img {
 .contact-form input, .contact-form textarea {
     width: 100%;
     padding: 10px;
-    border: 1px solid #ced4da;
+    border: 1px solid var(--border-color);
+    background-color: var(--card-bg);
+    color: var(--text-color);
     border-radius: 5px;
     box-sizing: border-box;
-    font-family: inherit;
 }
 
 .contact-form button {
@@ -82,13 +125,9 @@ img {
     cursor: pointer;
 }
 
-.social-container {
-    margin: 20px auto;
-}
-
 .social-btn {
     display: inline-block;
-    background-color: #007bff;
+    background-color: var(--primary-color);
     color: white;
     padding: 10px 20px;
     margin: 5px;
@@ -97,22 +136,27 @@ img {
     font-weight: bold;
 }
 
-.my-btn {
-    background-color: #007bff;
-    color: white;
-    border: none;
-    padding: 10px 20px;
-    font-size: 16px;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-/* የግርጌ ማስታወሻ (Footer) */
 footer {
     margin-top: 40px;
     padding: 15px;
-    background-color: #343a40;
+    background-color: #212529;
     color: white;
     font-size: 13px;
     border-radius: 5px;
+}
+
+/* Back to top button */
+.top-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
 }

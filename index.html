@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="am">
+<html lang="am" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +7,9 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <!-- Dark Mode Toggle Button -->
+    <button class="theme-toggle-btn" onclick="toggleTheme()">🌙 Dark</button>
 
     <!-- ዋናው ርዕስ -->
     <h1>እንኳን ወደ ድረ-ገጼ በሰላም መጡ!</h1>
@@ -21,7 +24,7 @@
         <p>ሰላም! እኔ አቡበከር ነኝ። የድረ-ገጽ ግንባታ ጥናቶችን እና የኮምፒውተር ፕሮግራሚንግ ቴክኖሎጂዎችን በመማር ላይ እገኛለሁ። አዳዲስ ቴክኖሎጂዎችን ማሰስ እና የራሴን ፕሮጀክቶች መገንባት እወዳለሁ።</p>
     </div>
 
-    <!-- የክህሎቶች ማሳያ (Skills/Tech Stack) -->
+    <!-- የክህሎቶች ማሳያ -->
     <div class="list-container">
         <h3>የእኔ የቴክኖሎጂ ክህሎቶች</h3>
         <div style="text-align: center;">
@@ -40,16 +43,18 @@
         <ul>
             <li>
                 <strong>የተማሪዎች ዳታቤዝ ማስተዳደሪያ (Student Database)</strong>
-                <p style="font-size: 14px; margin: 5px 0 10px 0;">ፓይተን (Python) እና ጂዩአይ (GUI) በመጠቀም የተማሪዎችን መረጃ መመዝገብ፣ መፈለግ እና ማጥፋት የሚያስችል ስክሪፕት።</p>
+                <p style="font-size: 14px; margin: 5px 0;">ፓይተን (Python) እና ጂዩአይ (GUI) በመጠቀም የተማሪዎችን መረጃ መመዝገብ፣ መፈለግ እና ማጥፋት የሚያስችል ስክሪፕት።</p>
+                <a href="https://github.com/abubekermuhammed" target="_blank" class="project-btn">ኮዱን ይመልከቱ</a>
             </li>
             <li>
                 <strong>የግል ድረ-ገጽ ፕሮጀክት (Personal Website)</strong>
-                <p style="font-size: 14px; margin: 5px 0 10px 0;">HTML፣ CSS እና JS በመጠቀም የተሰራ እና በ GitHub Pages ላይ የተጫነ የግል መግቢያ ድረ-ገጽ።</p>
+                <p style="font-size: 14px; margin: 5px 0;">HTML፣ CSS እና JS በመጠቀም የተሰራ እና በ GitHub Pages ላይ የተጫነ የግል መግቢያ ድረ-ገጽ።</p>
+                <a href="https://github.com/abubekermuhammed" target="_blank" class="project-btn">ኮዱን ይመልከቱ</a>
             </li>
         </ul>
     </div>
 
-    <!-- የእውቂያ ቅፅ (Contact Form) -->
+    <!-- የእውቂያ ቅፅ -->
     <div class="list-container">
         <h3>መልእክት ይላኩልኝ</h3>
         <form class="contact-form" onsubmit="sendMessage(event)">
@@ -67,7 +72,10 @@
         <a href="https://www.google.com" target="_blank" class="social-btn">ጎግል</a>
     </div>
 
-    <!-- የግርጌ ማስታወሻ (Footer) -->
+    <!-- Back to Top Button -->
+    <button class="top-btn" onclick="scrollToTop()">↑</button>
+
+    <!-- የግርጌ ማስታወሻ -->
     <footer>
         <p>© 2026 አቡበከር. መብቱ በህግ የተጠበቀ ነው።</p>
     </footer>
@@ -78,6 +86,22 @@
             let name = document.getElementById('senderName').value;
             alert("እናመሰግናለን " + name + "! መልእክትዎ በተሳካ ሁኔታ ተልኳል።");
             document.querySelector('.contact-form').reset();
+        }
+
+        function toggleTheme() {
+            let htmlTag = document.documentElement;
+            let themeBtn = document.querySelector('.theme-toggle-btn');
+            if (htmlTag.getAttribute('data-theme') === 'light') {
+                htmlTag.setAttribute('data-theme', 'dark');
+                themeBtn.innerHTML = '☀️ Light';
+            } else {
+                htmlTag.setAttribute('data-theme', 'light');
+                themeBtn.innerHTML = '🌙 Dark';
+            }
+        }
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
         }
     </script>
 
