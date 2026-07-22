@@ -4,6 +4,7 @@ body {
     text-align: center;
     padding: 20px;
     color: #212529;
+    margin: 0;
 }
 
 h1 {
@@ -22,7 +23,7 @@ img {
 
 .list-container {
     background-color: white;
-    max-width: 400px;
+    max-width: 450px;
     margin: 20px auto;
     padding: 20px;
     border-radius: 10px;
@@ -32,12 +33,53 @@ img {
 
 .list-container h3 {
     margin-top: 0;
-    color: #000;
+    color: #007bff;
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 8px;
 }
 
 .list-container ul {
     padding-right: 20px;
     text-align: right;
+}
+
+/* የክህሎቶች (Skills) ዲዛይን */
+.skills-badge {
+    display: inline-block;
+    background-color: #e9ecef;
+    color: #495057;
+    padding: 6px 12px;
+    margin: 4px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* የእውቂያ ቅፅ (Form) ዲዛይን */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.contact-form button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
 }
 
 .social-container {
@@ -53,11 +95,6 @@ img {
     border-radius: 5px;
     text-decoration: none;
     font-weight: bold;
-    transition: background-color 0.3s;
-}
-
-.social-btn:hover {
-    background-color: #0056b3;
 }
 
 .my-btn {
@@ -70,6 +107,12 @@ img {
     cursor: pointer;
 }
 
-.my-btn:hover {
-    background-color: #0056b3;
+/* የግርጌ ማስታወሻ (Footer) */
+footer {
+    margin-top: 40px;
+    padding: 15px;
+    background-color: #343a40;
+    color: white;
+    font-size: 13px;
+    border-radius: 5px;
 }
