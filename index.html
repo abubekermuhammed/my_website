@@ -24,6 +24,22 @@
             opacity: 0.8;
             border-top: 1px solid rgba(0,0,0,0.1);
         }
+        /* Style for Back to Down button */
+        .down-btn {
+            position: fixed;
+            bottom: 80px;
+            right: 20px;
+            z-index: 99;
+            background-color: #0077b5;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 45px;
+            height: 45px;
+            font-size: 20px;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+        }
     </style>
 </head>
 <body>
@@ -94,7 +110,8 @@
         <a href="mailto:abubekermuhammed@gmail.com" class="social-btn" style="background-color: #ea4335;">Email</a>
     </div>
 
-    <!-- Back to Top Button -->
+    <!-- Navigation Buttons (Back to Down & Back to Top) -->
+    <button class="down-btn" onclick="scrollToBottom()">↓</button>
     <button class="top-btn" onclick="scrollToTop()">↑</button>
 
     <!-- የግርጌ ማስታወሻ -->
@@ -124,6 +141,10 @@
 
         function scrollToTop() {
             window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function scrollToBottom() {
+            window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
         }
     </script>
 
