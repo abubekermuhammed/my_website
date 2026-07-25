@@ -1,152 +1,77 @@
 <!DOCTYPE html>
-<html lang="am" data-theme="light">
+<html lang="am">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>አቡበከር - ፕሮፌሽናል ድረ-ገጽ</title>
+    <title>የፕሮግራሚንግ ማስተማሪያ አፕ</title>
     <link rel="stylesheet" href="style.css">
-    <style>
-        html {
-            scroll-behavior: smooth;
-        }
-        .social-btn, .project-btn, button {
-            transition: all 0.3s ease;
-        }
-        .social-btn:hover, .project-btn:hover {
-            opacity: 0.85;
-            transform: translateY(-2px);
-        }
-        footer {
-            text-align: center;
-            padding: 20px;
-            margin-top: 30px;
-            font-size: 14px;
-            opacity: 0.8;
-            border-top: 1px solid rgba(0,0,0,0.1);
-        }
-        /* Style for Back to Down button */
-        .down-btn {
-            position: fixed;
-            bottom: 80px;
-            right: 20px;
-            z-index: 99;
-            background-color: #0077b5;
-            color: white;
-            border: none;
-            border-radius: 50%;
-            width: 45px;
-            height: 45px;
-            font-size: 20px;
-            cursor: pointer;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
-        }
-    </style>
+    <script src="html2canvas.min.js"></script>
 </head>
 <body>
-
-    <!-- Dark Mode Toggle Button -->
-    <button class="theme-toggle-btn" onclick="toggleTheme()">🌙 Dark</button>
-
-    <!-- ዋናው ርዕስ -->
-    <h1>እንኳን ወደ ድረ-ገጼ በሰላም መጡ!</h1>
-    <p>ይህ በ Termux እና በ Python አማካኝነት እየሰራ ያለ የግል ድረ-ገጽ ነው።</p>
-
-    <!-- የፎቶው ክፍል -->
-    <img src="my_image.jpg" alt="የእኔ ፎቶ">
-
-    <!-- ስለ እኔ ክፍል -->
-    <div class="list-container">
-        <h3>ስለ እኔ</h3>
-        <p>ሰላም! እኔ አቡበከር ነኝ። የድረ-ገጽ ግንባታ ጥናቶችን እና የኮምፒውተር ፕሮግራሚንግ ቴክኖሎጂዎችን በመማር ላይ እገኛለሁ። አዳዲስ ቴክኖሎጂዎችን ማሰስ እና የራሴን ፕሮጀክቶች መገንባት እወዳለሁ።</p>
-    </div>
-
-    <!-- የክህሎቶች ማሳያ -->
-    <div class="list-container">
-        <h3>የእኔ የቴክኖሎጂ ክህሎቶች</h3>
-        <div style="text-align: center;">
-            <span class="skills-badge">Python</span>
-            <span class="skills-badge">HTML5</span>
-            <span class="skills-badge">CSS3</span>
-            <span class="skills-badge">JavaScript</span>
-            <span class="skills-badge">Git & GitHub</span>
-            <span class="skills-badge">Termux</span>
+    <header>
+        <div class="header-content">
+            <h1>💻 ፕሮግራሚንግ መማሪያ</h1>
+            <button id="theme-toggle" onclick="toggleTheme()">🌙 Dark Mode</button>
         </div>
-    </div>
+        <p>መሰረታዊ እውቀቶችን ይማሩ | ኮድ ይለማመዱ | ሰርተፊኬት ያግኙ</p>
+    </header>
 
-    <!-- የሰራኋቸው ፕሮጀክቶች -->
-    <div class="list-container">
-        <h3>የሰራኋቸው ፕሮጀክቶች</h3>
-        <ul>
-            <li>
-                <strong>የተማሪዎች ዳታቤዝ ማስተዳደሪያ (Student Database)</strong>
-                <p style="font-size: 14px; margin: 5px 0;">ፓይተን (Python) እና ጂዩአይ (GUI) በመጠቀም የተማሪዎችን መረጃ መመዝገብ፣ መፈለግ እና ማጥፋት የሚያስችል ስክሪፕት።</p>
-                <a href="https://github.com/abubekermuhammed" target="_blank" class="project-btn">ኮዱን ይመልከቱ</a>
-            </li>
-            <li>
-                <strong>የግል ድረ-ገጽ ፕሮጀክት (Personal Website)</strong>
-                <p style="font-size: 14px; margin: 5px 0;">HTML፣ CSS እና JS በመጠቀም የተሰራ እና በ GitHub Pages ላይ የተጫነ የግል መግቢያ ድረ-ገጽ።</p>
-                <a href="https://github.com/abubekermuhammed" target="_blank" class="project-btn">ኮዱን ይመልከቱ</a>
-            </li>
-        </ul>
-    </div>
+    <main class="container">
+        <!-- የትምህርት ክፍሎች -->
+        <section class="card">
+            <h2>📚 ትምህርቶች</h2>
+            <div class="lesson">
+                <h3>1. HTML & CSS</h3>
+                <p>የድረ-ገጾችን መዋቅር (Structure) እና ዲዛይን ለመስራት የሚያገለግሉ መሰረታዊ ቋንቋዎች ናቸው።</p>
+            </div>
+            <div class="lesson">
+                <h3>2. JavaScript</h3>
+                <p>ድረ-ገጾችን መስተጋብራዊ (Interactive) የሚያደርግ የድር ማበልጸጊያ ቋንቋ ነው።</p>
+            </div>
+            <div class="lesson">
+                <h3>3. Python</h3>
+                <p>ለጀማሪዎች ቀላል የሆነ፣ ለዳታ ሳይንስ እና ለአርቲፊሻል ኢንተለጀንስ (AI) የሚያገለግል ቋንቋ ነው።</p>
+            </div>
+        </section>
 
-    <!-- የእውቂያ ቅፅ -->
-    <div class="list-container">
-        <h3>መልእክት ይላኩልኝ</h3>
-        <form class="contact-form" onsubmit="sendMessage(event)">
-            <input type="text" id="senderName" placeholder="ስምዎን ያስገቡ" required>
-            <input type="email" id="senderEmail" placeholder="ኢሜይልዎን ያስገቡ" required>
-            <textarea id="senderMessage" rows="4" placeholder="መልእክትዎን እዚህ ይጻፉ..." required></textarea>
-            <button type="submit">መልእክት ላክ</button>
-        </form>
-    </div>
+        <!-- የኮድ መለማመጃ -->
+        <section class="card">
+            <h2>🧪 የኮድ መለማመጃ (Playground)</h2>
+            <textarea id="code-input" placeholder="HTML ኮድ እዚህ ይፃፉ...&#10;ምሳሌ: <h1>ሰላም!</h1>"></textarea>
+            <button class="btn-primary" onclick="runCode()">ኮዱን አስኪድ (Run) 🚀</button>
+            <div class="output-title">የኮዱ ውጤት፦</div>
+            <iframe id="code-output"></iframe>
+        </section>
 
-    <!-- የማህበራዊ ሚዲያ አድራሻዎች -->
-    <div class="list-container" style="text-align: center;">
-        <h3>ከእኔ ጋር ይገናኙ</h3>
-        <a href="https://t.me/abubekermuhammed" target="_blank" class="social-btn" style="background-color: #0088cc;">Telegram</a>
-        <a href="https://github.com/abubekermuhammed" target="_blank" class="social-btn" style="background-color: #333;">GitHub</a>
-        <a href="https://linkedin.com/in/abubekermuhammed" target="_blank" class="social-btn" style="background-color: #0077b5;">LinkedIn</a>
-        <a href="mailto:abubekermuhammed@gmail.com" class="social-btn" style="background-color: #ea4335;">Email</a>
-    </div>
+        <!-- የጥያቄዎች ክፍል -->
+        <section class="card">
+            <h2>🧠 እውቀትዎን ይፈትኑ</h2>
+            <div id="quiz-container">
+                <p id="question">ጥያቄው እዚህ ይወጣል...</p>
+                <div id="options-container"></div>
+                <div id="explanation" class="explanation-box" style="display:none;"></div>
+                <button id="next-btn" onclick="nextQuestion()" style="display:none;">ቀጣይ ጥያቄ ➡️</button>
+            </div>
+            <div id="result" class="result-box" style="display:none;"></div>
+        </section>
 
-    <!-- Navigation Buttons (Back to Down & Back to Top) -->
-    <button class="down-btn" onclick="scrollToBottom()">↓</button>
-    <button class="top-btn" onclick="scrollToTop()">↑</button>
+        <!-- የሰርተፊኬት ክፍል -->
+        <section id="cert-section" class="card" style="display:none;">
+            <h2>📜 የትምህርት ሰርተፊኬት</h2>
+            <div id="certificate-card" class="cert-card">
+                <h3>የምስክር ወረቀት</h3>
+                <p>ይህ ሰርተፊኬት ለተከበሩ</p>
+                <input type="text" id="user-name" value="አቡበከር ሙሀመድ">
+                <p>የመሰረታዊ ፕሮግራሚንግ ትምህርቶችን በብቃት ስለአጠናቀቁ የተሰጠ ነው።</p>
+                <div class="cert-badge">🏆 የተረጋገጠ ስኬት (2026)</div>
+            </div>
+            <button class="btn-primary" onclick="downloadCertificate()" style="margin-top: 15px; width: 100%;">ሰርተፊኬቱን ዶውሎድ አድርግ 📥</button>
+        </section>
+    </main>
 
-    <!-- የግርጌ ማስታወሻ -->
     <footer>
-        <p>© 2026 አቡበከር. መብቱ በህግ የተጠበቀ ነው።</p>
+        <p>&copy; 2026 በአቡበከር የተሰራ</p>
     </footer>
-
-    <script>
-        function sendMessage(event) {
-            event.preventDefault();
-            let name = document.getElementById('senderName').value;
-            alert("እናመሰግናለን " + name + "! መልእክትዎ በተሳካ ሁኔታ ተልኳል።");
-            document.querySelector('.contact-form').reset();
-        }
-
-        function toggleTheme() {
-            let htmlTag = document.documentElement;
-            let themeBtn = document.querySelector('.theme-toggle-btn');
-            if (htmlTag.getAttribute('data-theme') === 'light') {
-                htmlTag.setAttribute('data-theme', 'dark');
-                themeBtn.innerHTML = '☀️ Light';
-            } else {
-                htmlTag.setAttribute('data-theme', 'light');
-                themeBtn.innerHTML = '🌙 Dark';
-            }
-        }
-
-        function scrollToTop() {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
-
-        function scrollToBottom() {
-            window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
-        }
-    </script>
-
+    <script src="script.js"></script>
 </body>
 </html>

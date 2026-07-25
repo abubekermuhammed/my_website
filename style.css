@@ -1,162 +1,21 @@
-:root {
-    --bg-color: #f8f9fa;
-    --text-color: #212529;
-    --card-bg: #ffffff;
-    --primary-color: #007bff;
-    --border-color: #e9ecef;
-}
-
-[data-theme="dark"] {
-    --bg-color: #121212;
-    --text-color: #e0e0e0;
-    --card-bg: #1e1e1e;
-    --primary-color: #375a7f;
-    --border-color: #333333;
-}
-
-body {
-    font-family: sans-serif;
-    background-color: var(--bg-color);
-    color: var(--text-color);
-    text-align: center;
-    padding: 20px;
-    margin: 0;
-    transition: background-color 0.3s, color 0.3s;
-}
-
-/* Dark Mode Toggle Button */
-.theme-toggle-btn {
-    position: fixed;
-    top: 15px;
-    left: 15px;
-    background-color: var(--primary-color);
-    color: white;
-    border: none;
-    padding: 8px 15px;
-    border-radius: 20px;
-    cursor: pointer;
-    font-weight: bold;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
-}
-
-img {
-    width: 200px;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 50%;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-    margin: 20px 0;
-}
-
-.list-container {
-    background-color: var(--card-bg);
-    max-width: 450px;
-    margin: 20px auto;
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-    text-align: right;
-    transition: background-color 0.3s;
-}
-
-.list-container h3 {
-    margin-top: 0;
-    color: var(--primary-color);
-    border-bottom: 2px solid var(--border-color);
-    padding-bottom: 8px;
-}
-
-.list-container ul {
-    padding-right: 20px;
-    text-align: right;
-    list-style-type: none;
-}
-
-.list-container li {
-    margin-bottom: 15px;
-}
-
-.skills-badge {
-    display: inline-block;
-    background-color: var(--border-color);
-    color: var(--text-color);
-    padding: 6px 12px;
-    margin: 4px;
-    border-radius: 20px;
-    font-size: 14px;
-    font-weight: bold;
-}
-
-.project-btn {
-    display: inline-block;
-    background-color: var(--primary-color);
-    color: white;
-    padding: 5px 12px;
-    font-size: 12px;
-    border-radius: 4px;
-    text-decoration: none;
-    margin-top: 5px;
-}
-
-.contact-form {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    margin-top: 15px;
-}
-
-.contact-form input, .contact-form textarea {
-    width: 100%;
-    padding: 10px;
-    border: 1px solid var(--border-color);
-    background-color: var(--card-bg);
-    color: var(--text-color);
-    border-radius: 5px;
-    box-sizing: border-box;
-}
-
-.contact-form button {
-    background-color: #28a745;
-    color: white;
-    border: none;
-    padding: 10px;
-    border-radius: 5px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.social-btn {
-    display: inline-block;
-    background-color: var(--primary-color);
-    color: white;
-    padding: 10px 20px;
-    margin: 5px;
-    border-radius: 5px;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-footer {
-    margin-top: 40px;
-    padding: 15px;
-    background-color: #212529;
-    color: white;
-    font-size: 13px;
-    border-radius: 5px;
-}
-
-/* Back to top button */
-.top-btn {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    background-color: var(--primary-color);
-    color: white;
-    border: none;
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    cursor: pointer;
-    font-size: 18px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
-}
+:root { --bg-color: #f4f7f6; --card-bg: white; --text-color: #333; --lesson-bg: #f8f9fa; }
+body.dark-mode { --bg-color: #121212; --card-bg: #1e1e1e; --text-color: #e0e0e0; --lesson-bg: #2c2c2c; }
+body { font-family: 'Segoe UI', Tahoma, sans-serif; background-color: var(--bg-color); margin: 0; padding: 0; color: var(--text-color); }
+header { background: linear-gradient(135deg, #2c3e50, #3498db); color: white; text-align: center; padding: 20px 10px; }
+.header-content { display: flex; justify-content: space-between; align-items: center; max-width: 600px; margin: 0 auto; }
+#theme-toggle { background: rgba(255,255,255,0.2); color: white; border: 1px solid white; padding: 6px 12px; border-radius: 20px; cursor: pointer; }
+.container { max-width: 600px; margin: 20px auto; padding: 0 10px; }
+.card { background: var(--card-bg); padding: 20px; margin-bottom: 20px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.08); }
+.lesson { background: var(--lesson-bg); border-left: 5px solid #3498db; padding: 10px 15px; margin-bottom: 12px; border-radius: 4px; }
+#code-input { width: 95%; height: 90px; font-family: monospace; padding: 10px; border: 1px solid #ccc; border-radius: 6px; margin-bottom: 10px; background-color: var(--lesson-bg); color: var(--text-color); }
+.btn-primary { background-color: #27ae60; color: white; border: none; padding: 12px 15px; border-radius: 6px; cursor: pointer; font-size: 16px; font-weight: bold; }
+.output-title { margin-top: 10px; font-weight: bold; }
+#code-output { width: 100%; height: 100px; border: 1px dashed #3498db; border-radius: 6px; margin-top: 5px; background: white; }
+.btn-option { display: block; width: 100%; padding: 12px; margin: 8px 0; background-color: #3498db; color: white; border: none; border-radius: 8px; font-size: 16px; cursor: pointer; }
+.explanation-box { margin-top: 10px; padding: 10px; background: #eaf2f8; color: #1b4f72; border-radius: 6px; font-size: 14px; }
+#next-btn { background-color: #f39c12; color: white; padding: 10px 20px; border: none; border-radius: 6px; margin-top: 10px; font-size: 16px; }
+.result-box { text-align: center; padding: 15px; background: #e8f8f5; border-radius: 8px; color: #16a085; }
+.cert-card { border: 4px double #f39c12; padding: 20px; text-align: center; background: #fffdf9; color: #333; border-radius: 10px; }
+#user-name { font-size: 18px; text-align: center; font-weight: bold; padding: 6px; border: 1px solid #f39c12; border-radius: 4px; margin: 8px 0; width: 80%; background: #fff; color: #333; }
+.cert-badge { margin-top: 15px; font-weight: bold; font-size: 16px; color: #d35400; }
+footer { text-align: center; padding: 15px; color: #7f8c8d; }
